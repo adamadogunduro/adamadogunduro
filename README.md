@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Abdullahi Adam Adogunduro 👋
 
-<!--
-**adamadogunduro/adamadogunduro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Statistician | Data Analyst | Excel Specialist | Business Analyst**
 
-Here are some ideas to get you started:
+I'm a Statistician with a B.Sc. in Statistics and a strong interest in data analytics, statistical computing, business intelligence, and data-driven decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with data to uncover insights, solve problems, and communicate findings through meaningful analysis and visualisations.
+
+## 👨‍💻 About Me
+
+- 🎓 B.Sc. Statistics, Usmanu Danfodiyo University, Sokoto.
+- 💼 Statistician II at Kwara State Bureau of Statistics.
+- 📊 Interested in statistical analysis, business intelligence, and predictive modelling.
+- 📚 Exploring statistical computing and data mining.
+- 🚀 Building practical data projects and continuously developing my analytical skills.
+
+## 🛠️ Technical Skills
+
+- **Data Analysis:** Microsoft Excel, SQL, Python, R
+- **Data Visualisation:** Power BI, Tableau, Excel
+- **Statistical Analysis:** SPSS, Minitab, R
+- **Programming & Analysis:** Python, pandas, data cleaning, exploratory data analysis
+- **Business Intelligence:** Dashboard development, reporting, and data storytelling
+
+## 📌 Areas of Interest
+
+- Data Cleaning and Preparation
+- Exploratory Data Analysis (EDA)
+- Statistical Modelling
+- Predictive Analytics
+- Business Intelligence
+- Data Visualisation
+- Time Series Analysis
+
+## 📂 Featured Projects
+
+I use this space to document my learning journey and showcase practical projects involving data analysis, statistics, and visualisation.
+
+More projects will be added as I continue developing my portfolio.
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [Abdullahi Adam Adogunduro](https://linkedin.com/in/adamadogunduro)
+- **Medium:** [Read my articles](https://adamadogunduro.medium.com)
+- **DataSciencePortfol.io:** [View my Data Portfolio](https://datascienceportfol.io/adamadogunduro)
+- **GitHub:** [@adamadogunduro](https://github.com/adamadogunduro)
+
+---
+
+*Turning data into insights, one project at a time.*
