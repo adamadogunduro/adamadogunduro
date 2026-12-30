@@ -16,6 +16,7 @@ I enjoy working with data to uncover insights, solve problems, and communicate f
 
 ## 🛠️ Technical Skills
 
+- **Office & Productivity Software:** Microsoft Excel, Word, PowerPoint
 - **Data Analysis:** Microsoft Excel, SQL, Python, R
 - **Data Visualisation:** Power BI, Tableau, Excel
 - **Statistical Analysis:** SPSS, Minitab, R, Stata, OriginLab
