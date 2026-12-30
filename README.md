@@ -18,7 +18,7 @@ I enjoy working with data to uncover insights, solve problems, and communicate f
 
 - **Data Analysis:** Microsoft Excel, SQL, Python, R
 - **Data Visualisation:** Power BI, Tableau, Excel
-- **Statistical Analysis:** SPSS, Minitab, R
+- **Statistical Analysis:** SPSS, Minitab, R, Stata, OriginLab
 - **Programming & Analysis:** Python, pandas, data cleaning, exploratory data analysis
 - **Business Intelligence:** Dashboard development, reporting, and data storytelling
 
